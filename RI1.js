@@ -186,11 +186,11 @@ for (let i = 0; i < todospersonagens.length; i++) {
         }
 
         if (per_1_pontos > per_2_pontos) {
-            console.log(per_1.codinome + ' venceu ' + per_2.codinome);
+            console.log(per_1.codinome + ' ganhou do: ' + per_2.codinome);
         } else if (per_2_pontos > per_1_pontos) {
-            console.log(per_2.codinome + ' venceu ' + per_1.codinome);
+            console.log(per_2.codinome + ' ganhou do: ' + per_1.codinome);
         } else {
-            console.log(per_1.codinome + ' empatou com ' + per_2.codinome);
+            console.log(per_1.codinome + ' empatou com: ' + per_2.codinome);
         }
     }
 }
